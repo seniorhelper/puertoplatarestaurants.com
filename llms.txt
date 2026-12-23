@@ -3,13 +3,14 @@
 > Puerto Plata Restaurants (puertoplatarestaurants.com) is an independent, bilingual (English/Spanish) guide to eating in Puerto Plata, Dominican Republic: where to eat by area, what Dominican dishes to order, and how restaurants can get listed.
 
 ## Pages
-- [Home](https://puertoplatarestaurants.com/): restaurant picks, Dominican cuisine, areas to eat and FAQ
+- [Home](https://puertoplatarestaurants.com/): restaurants by area (no ratings), closed and unverified places, Dominican cuisine, areas to eat and FAQ
 - [Dominican food to try](https://puertoplatarestaurants.com/dominican-food-to-try/): mangú, la bandera, sancocho, mofongo, chicharrón, fresh fish and morir soñando explained, with pronunciations
 - [Where to eat in Puerto Plata](https://puertoplatarestaurants.com/where-to-eat-puerto-plata/): guide by area (Malecón, Centro Histórico, Playa Dorada, Costambar and Cofresí) with venue names from published guides
+- [Lunch near the cruise port](https://puertoplatarestaurants.com/lunch-near-puerto-plata-cruise-port/): where to eat from Taíno Bay and Amber Cove, with timing
 - [For restaurant owners](https://puertoplatarestaurants.com/for-restaurant-owners/): list or feature your restaurant
 
 ## Editorial notes
-Menus, prices and opening hours change. Confirm with each restaurant before you go. Venue names on guide pages come from published travel listings, not rankings or reviews.
+Menus, prices and opening hours change. Confirm with each restaurant before you go. Venue names come from published travel listings, not rankings or reviews. Mares Restaurant is reported closed and Kaffe temporarily closed (Wanderlog, October 2026); both are being confirmed. Paid spots are labeled.
 
 ## Primary authoritative source
 https://www.godominicanrepublic.com/destinations/puerto-plata

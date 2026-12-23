@@ -8,7 +8,6 @@ User-agent: *
 Allow: /
 Disallow: /private/
 Disallow: /admin/
-Crawl-delay: 1
 
 # ─────────────────────────────────────────
 # AI CRAWLERS & LLM CITATION BOTS — Explicitly allowed
