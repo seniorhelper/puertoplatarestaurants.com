@@ -143,7 +143,7 @@
       text-decoration: none;
     }
     .header-logo img {
-      height: 220px;
+      height: 84px;
       width: auto;
       max-width: 520px;
       object-fit: contain;
@@ -1456,11 +1456,11 @@
     * { min-width: 0; }
 
     @media (max-width: 900px) {
-      .header-logo img { height: 160px; max-width: 380px; }
+      .header-logo img { height: 84px; max-width: 380px; }
     }
     @media (max-width: 768px) {
       header { padding: 0 16px; height: 76px; }
-      .header-logo img { height: 130px; max-width: 280px; }
+      .header-logo img { height: 70px; max-width: 280px; }
       .header-nav a:not(.header-cta) { display: none; }
       .header-cta { padding: 8px 14px; font-size: 12px !important; }
       .hero-content { padding: 0 20px; }
@@ -1483,7 +1483,7 @@
     @media (max-width: 480px) {
       .hero h1 { font-size: 2.2rem; }
       .hero-stat strong { font-size: 1.4rem; }
-      .header-logo img { height: 100px; max-width: 220px; }
+      .header-logo img { height: 70px; max-width: 220px; }
       .photo-mosaic { grid-template-columns: 1fr; }
       .why-grid { grid-template-columns: 1fr; }
       .ingredients-list ul { grid-template-columns: 1fr; }
@@ -1735,7 +1735,7 @@
         Dominican cooking mixes Taíno ingredients, African techniques and Spanish flavors. On this coast you also get plenty of fish, coconut and plantain.
       </p>
 
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; margin-bottom: 56px; position: relative; z-index: 1;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 56px; align-items: center; margin-bottom: 56px; position: relative; z-index: 1;">
         <div>
           <p style="margin-bottom: 20px;" data-en="Cacao and coffee grow in the hills of the Cordillera Septentrional behind the city. At markets and fruit stands, look for guineo (banana), lechosa (papaya) and chinola (passion fruit)." data-es="En las lomas de la Cordillera Septentrional, detrás de la ciudad, se dan el cacao y el café. En el mercado y los puestos de frutas busca guineo, lechosa y chinola.">
             Cacao and coffee grow in the hills of the Cordillera Septentrional behind the city. At markets and fruit stands, look for guineo (banana), lechosa (papaya) and chinola (passion fruit).
@@ -2767,7 +2767,7 @@
   document.querySelectorAll('a.eml[data-a]').forEach(function(a){
     var e = addr(a), sj = a.getAttribute('data-s');
     a.href = 'mailto:' + e + (sj ? '?subject=' + encodeURIComponent(sj) : '');
-    if (!a.textContent.trim()) a.textContent = e;
+    if (!a.textContent.trim() && !a.querySelector('img')) a.textContent = e;
   });
   document.querySelectorAll('form[data-a][data-b]').forEach(function(form){
     var st = form.querySelector('.fs-status');
