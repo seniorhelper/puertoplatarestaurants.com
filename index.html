@@ -1981,7 +1981,7 @@
         <!-- Ingredient palette -->
         <div>
           <div class="ingredient-palette">
-            <h4 data-en="🛒 Local Ingredients — Drag to Your Bowl" data-es="🛒 Ingredientes Locales — Arrastra a Tu Bol">🛒 Local Ingredients — Drag to Your Bowl</h4>
+            <h4 data-en="🛒 Local Ingredients — Tap or Drag to Your Bowl" data-es="🛒 Ingredientes Locales — Arrastra a Tu Bol">🛒 Local Ingredients — Tap or Drag to Your Bowl</h4>
             <div class="ingredient-items" id="ingredient-palette">
               <div class="ingredient-item" draggable="true" data-ingredient="🌿 Cilantro" data-type="herb">🌿 Cilantro</div>
               <div class="ingredient-item" draggable="true" data-ingredient="🍌 Green Plantain" data-type="base">🍌 Green Plantain</div>
@@ -2659,6 +2659,13 @@
         item.classList.add('dragging');
       });
       item.addEventListener('dragend', () => item.classList.remove('dragging'));
+      item.addEventListener('click', () => {
+        const ingredient = item.dataset.ingredient;
+        if (!droppedItems.includes(ingredient) && droppedItems.length < 8) {
+          droppedItems.push(ingredient);
+          renderDropped();
+        }
+      });
     });
 
     const dropZone = document.getElementById('drop-zone');
